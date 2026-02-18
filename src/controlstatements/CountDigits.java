@@ -1,0 +1,17 @@
+package controlstatements;
+
+public class CountDigits {
+
+	public static void main(String[] args) {
+		int number=1234;
+		int count=0;
+		while(number!=0){
+			count++;
+			number=number/10;
+		}
+
+		System.out.println("count of numbers in 1234 is - " + count);
+
+	}
+
+}
